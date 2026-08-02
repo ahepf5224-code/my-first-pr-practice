@@ -8,7 +8,7 @@ A tiny sandbox repo for practicing the GitHub pull request workflow.
 
 ## Usage
 
-Run the script wit Python 3:
+Run the script with Python 3:
 
 ```bash
 python greet.py
